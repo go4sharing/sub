@@ -5,17 +5,9 @@ log-level: info
 external-controller: ':9090'
 proxies:
   - name: 德国 - 法兰克福 - 1
-    server: 151.242.31.198
-    type: ss
+    server: 151.242.31.143
+    type: vmess
     country: 🇮🇷IR
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    delay: 2654
-  - name: 德国 - 法兰克福 - 2
-    server: 64.204.147.197
-    type: vmess
-    country: 🇺🇸US
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -25,9 +17,9 @@ proxies:
     h2-opts: {}
     tls: true
     skip-cert-verify: true
-    delay: 2270
-  - name: 美国 - 达拉斯 - 2
-    server: 173.232.182.114
+    delay: 1478
+  - name: 美国 - 波士顿 - 1
+    server: 176.116.34.6
     type: vmess
     country: 🇺🇸US
     port: 11371
@@ -39,9 +31,9 @@ proxies:
     h2-opts: {}
     tls: true
     skip-cert-verify: true
-    delay: 723
-  - name: 美国 - 丹佛 - 1
-    server: 76.9.109.15
+    delay: 1051
+  - name: 美国 - 丹佛 - 2
+    server: 76.9.109.42
     type: vmess
     country: 🇺🇸US
     port: 11371
@@ -53,45 +45,35 @@ proxies:
     h2-opts: {}
     tls: true
     skip-cert-verify: true
-    delay: 1017
-  - name: 美国 - 芝加哥 - 3
-    server: 40.27.216.35
-    type: vmess
-    country: 🇺🇸US
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    http-opts: {}
-    h2-opts: {}
-    tls: true
-    skip-cert-verify: true
-    delay: 2794
-  - name: 中国 - 北京 - 1
-    server: 120.48.133.162
-    type: vmess
-    country: 🇨🇳CN
-    port: 10086
-    uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
-    alterId: 0
-    cipher: auto
-    network: ws
-    http-opts: {}
-    h2-opts: {}
-    skip-cert-verify: true
-    ws-opts:
-      path: /
-    delay: 416
+    delay: 2439
   - name: undefined - undefined - 1
+    server: ja304.magiclampcloud.cn
+    type: trojan
+    country: 🇨🇳CN
+    port: 59443
+    password: 06cf12a7fab279375e55e2f0cfdef381
+    skip-cert-verify: true
+    udp: true
+    delay: 2459
+  - name: undefined - undefined - 10
     server: tyy129.magiclampcloud.com
     type: trojan
     country: 🇨🇳CN
     port: 59443
-    password: ad2ac27a9fa52023755a961d77632f23
+    password: 5f9b5bfbf52c85aeddefdca3abc694b1
+    sni: tyy129.magiclampcloud.com
     skip-cert-verify: true
     udp: true
-    delay: 351
+    delay: 1423
+  - name: undefined - undefined - 11
+    server: tyy129.magiclampcloud.com
+    type: trojan
+    country: 🇨🇳CN
+    port: 59443
+    password: 0255972f1b5cc33c6f87fbc561085684
+    skip-cert-verify: true
+    udp: true
+    delay: 1119
   - name: undefined - undefined - 2
     server: ja262.magiclampcloud.cn
     type: trojan
@@ -101,27 +83,37 @@ proxies:
     sni: ja262.magiclampcloud.cn
     skip-cert-verify: true
     udp: true
-    delay: 165
+    delay: 1121
   - name: undefined - undefined - 3
     server: ja262.magiclampcloud.cn
     type: trojan
     country: 🇨🇳CN
     port: 59443
-    password: 2fa9fbc5087f5905380fcac2479e2156
+    password: 23516889fd0914ecce15d80d60365c09
     sni: ja262.magiclampcloud.cn
     skip-cert-verify: true
     udp: true
-    delay: 350
+    delay: 1425
   - name: undefined - undefined - 4
-    server: ja304.magiclampcloud.cn
+    server: tyy129.magiclampcloud.com
     type: trojan
     country: 🇨🇳CN
     port: 59443
-    password: 06cf12a7fab279375e55e2f0cfdef381
+    password: 367473e73056a0192925e43298b88201
     skip-cert-verify: true
     udp: true
-    delay: 140
+    delay: 1433
   - name: undefined - undefined - 5
+    server: 118.253.167.243
+    type: trojan
+    country: 🇨🇳CN
+    port: 59443
+    password: 14bac0e43c849123ccb0fd0690f24316
+    sni: tyy129.magiclampcloud.com
+    skip-cert-verify: true
+    udp: true
+    delay: 542
+  - name: undefined - undefined - 6
     server: tyy129.magiclampcloud.com
     type: trojan
     country: 🇨🇳CN
@@ -130,18 +122,28 @@ proxies:
     sni: tyy129.magiclampcloud.com
     skip-cert-verify: true
     udp: true
-    delay: 139
-  - name: undefined - undefined - 6
-    server: tyy129.magiclampcloud.com
+    delay: 1120
+  - name: undefined - undefined - 7
+    server: ja262.magiclampcloud.cn
     type: trojan
     country: 🇨🇳CN
     port: 59443
-    password: 5f9b5bfbf52c85aeddefdca3abc694b1
-    sni: tyy129.magiclampcloud.com
+    password: 2fa9fbc5087f5905380fcac2479e2156
+    sni: ja262.magiclampcloud.cn
     skip-cert-verify: true
     udp: true
-    delay: 349
-  - name: undefined - undefined - 7
+    delay: 1432
+  - name: undefined - undefined - 8
+    server: ja262.magiclampcloud.cn
+    type: trojan
+    country: 🇨🇳CN
+    port: 59443
+    password: 002023c45d18bca3eba2757bb683309a
+    sni: ja262.magiclampcloud.cn
+    skip-cert-verify: true
+    udp: true
+    delay: 1132
+  - name: undefined - undefined - 9
     server: tyy129.magiclampcloud.com
     type: trojan
     country: 🇨🇳CN
@@ -150,13 +152,4 @@ proxies:
     sni: tyy129.magiclampcloud.com
     skip-cert-verify: true
     udp: true
-    delay: 269
-  - name: undefined - undefined - 8
-    server: tyy129.magiclampcloud.com
-    type: trojan
-    country: 🇨🇳CN
-    port: 59443
-    password: 0255972f1b5cc33c6f87fbc561085684
-    skip-cert-verify: true
-    udp: true
-    delay: 349
+    delay: 1425
